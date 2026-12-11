@@ -123,7 +123,7 @@ We also acknowledge the collective knowledge and expertise that has directly sup
 
 We encourage contributions from all parties interested in the development of the Reference Architecture.
 
-You can get in contact with us to provide feedback, thoughts, or questions directly to [distf@dia.govt.nz](mailto:distf@dia.govt.nz).
+You can get in contact with us to provide feedback, thoughts, or questions directly to [distf@gdda.govt.nz](mailto:distf@gdda.govt.nz).
 
 ## Versioning
 
